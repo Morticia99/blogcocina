@@ -1,0 +1,71 @@
+.card-home {
+    background-color: #61b69e !important;
+    border: 1px solid #dee2e6;
+    border-radius: 0.25rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+}
+.card-home:hover {
+    transform: translateY(-5px);
+}
+body {
+    background: url("/images/fondoweb.png");
+    background-size: cover;
+}
+.fondoreceta {
+    background-color: #61b69e;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.formularioreceta {
+    background-color: #61b69e;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);   
+}
+.formularioreceta label {
+    font-weight: bold;
+    font-size: 20px;
+    font-style: italic !important;
+}
+
+.btn-like {
+    background-color: teal !important;
+    border: 2px solid #0d4a8b !important;
+    color: #10345a !important;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.btn-like:hover {
+    background-color: #0d4a8b !important;
+    color: #fff !important;
+    transform: scale(1.05);
+}
+.imagereceta {
+    max-width: 100%;
+    height: auto;
+    border-radius: 15px;
+   
+}
+.recetabody{
+    font-size: 18px;
+    line-height: 1.6;
+}
+.botonbuscar {
+    background-color: #61b69e !important;
+    color: #fff !important;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.botonbuscar:hover {
+    background-color: #76dcd7 !important;
+    color: #fff !important;
+    transform: scale(1.05);
+}

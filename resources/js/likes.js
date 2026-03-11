@@ -1,0 +1,1 @@
+console.log("Archivo de likes.js cargado correctamente.");
